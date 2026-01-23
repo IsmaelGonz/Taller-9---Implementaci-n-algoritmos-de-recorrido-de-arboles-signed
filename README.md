@@ -2,13 +2,7 @@
 
 ## Docente
 Ing. Andrés Roberto Navas Castellanos
-
-## Integrantes
-
-- Mateo Fabián Silva Aguilar
-
-- Ariel Ismael González Astudillo
-
+---
 ## Descripción
 Este proyecto corresponde al **Taller N.º 9 de la asignatura Estructura de Datos**, cuyo objetivo es implementar y comprender los distintos **algoritmos de recorrido de árboles binarios** en Java.
 
